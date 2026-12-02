@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FTI 26 – Angkatan Fakultas Teknologi Informasi 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='60,6 108,33 108,87 60,114 12,87 12,33' fill='%232338f5' stroke='%23ffc933' stroke-width='8'/%3E%3Ctext x='60' y='77' font-size='44' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'%3E26%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2338f5;--sun:#ffc933;--bg:#f6f7ff;--surface:#fff;--text:#0f1433;--muted:#555c80;--line:#d9dcf2;--accent:#2338f5;
+--head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Instrument Sans","Segoe UI",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1030;--surface:#151a45;--text:#eef0ff;--muted:#a3a9d6;--line:#2a3070;--blue:#4457ff;--accent:#ffc933}}
+:root[data-theme="dark"]{--bg:#0c1030;--surface:#151a45;--text:#eef0ff;--muted:#a3a9d6;--line:#2a3070;--blue:#4457ff;--accent:#ffc933}
+*{box-sizing:border-box}html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.6 var(--body)}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}.logo{display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+
+/* banner & nav */
+#banner{background:var(--sun);color:#0f1433;font-weight:600;padding:8px 0}
+#banner .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between}
+#banner button{background:none;border:0;font-size:1.3rem;cursor:pointer;color:#0f1433}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:60px;overflow-x:auto}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.2rem var(--head);margin-right:auto;text-decoration:none;white-space:nowrap}
+nav a:not(.brand){text-decoration:none;font-weight:500;color:var(--muted);white-space:nowrap}
+nav a:not(.brand):hover{color:var(--text)}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue);color:#fff;padding:52px 0 60px;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:36px 36px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+#fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#fx i{position:absolute;left:0;top:0;border-radius:50%;opacity:0;transition:opacity .3s;will-change:transform}
+#fx i.g{width:420px;height:420px;margin:-210px 0 0 -210px;background:radial-gradient(circle,rgba(255,201,51,.38),transparent 65%)}
+#fx i.d{width:14px;height:14px;margin:-7px 0 0 -7px;background:#ffc933}
+#fx.on i{opacity:1}
+.hero h1{font:800 clamp(4.5rem,17vw,10rem)/.85 var(--head);letter-spacing:-.05em;margin:0}.hero h1 span{color:var(--sun)}
+.hero p{max-width:34ch;font-size:1.25rem;margin:20px 0 0}
+.hero .logo{width:min(100%,300px);margin-left:auto;filter:drop-shadow(0 16px 0 rgba(0,0,0,.18))}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:26px;font-weight:500}
+.stats div{border-left:4px solid var(--sun);padding-left:12px}.stats strong{display:block;font:800 1.8rem/1 var(--head)}
+.cd{margin-top:28px;background:rgba(0,0,0,.22);border-radius:16px;padding:16px;max-width:460px}
+.cd small{display:block;font-weight:600;margin-bottom:8px}.cd .t{display:flex;gap:10px}
+.cd .t div{flex:1;text-align:center;background:rgba(255,255,255,.12);border-radius:10px;padding:8px 0;font-size:.8rem}
+.cd .t b{display:block;font:800 1.8rem/1.1 var(--head);font-variant-numeric:tabular-nums}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .logo{width:130px;margin:0;order:-1}}
+
+/* umum */
+section{padding:64px 0}.band{background:var(--surface);border-block:1px solid var(--line)}
+h2{font:800 clamp(2rem,6vw,2.8rem)/1.05 var(--head);letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.band .card{background:var(--bg)}.card h3{font:800 1.2rem var(--head);margin:0 0 8px}
+.card p,.card ul{margin:0;color:var(--muted)}.card ul{padding-left:18px}
+.arti{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center}.arti .logo{width:180px}
+@media (max-width:640px){.arti{grid-template-columns:1fr}.arti .logo{width:120px}}
+.ava{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:800 1.1rem var(--head);color:#0f1433}
+.org{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.org .card{text-align:center}
+.org .ava{margin:0 auto 10px;width:70px;height:70px;font-size:1.4rem}.org small{display:block;color:var(--accent);font-weight:600}
+
+/* anggota */
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.search{flex:1 1 240px;max-width:400px;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 15px;cursor:pointer;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.member{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:14px;align-items:center;cursor:pointer;text-align:left;width:100%}
+.member:hover{border-color:var(--blue)}.member strong{display:block;line-height:1.25}.member small{color:var(--muted)}
+.empty{color:var(--muted);display:none}
+
+/* tombol, polling, galeri, pesan, timeline */
+.btn{display:inline-block;padding:11px 20px;border-radius:12px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--text);border:2px solid var(--line)}
+.poll button{display:block;width:100%;text-align:left;position:relative;overflow:hidden;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 16px;margin-bottom:10px;cursor:pointer}
+.poll i{position:absolute;inset:0 auto 0 0;background:var(--blue);opacity:.2;width:0;transition:width .5s}
+.poll span{position:relative;display:flex;justify-content:space-between;gap:10px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.shot{aspect-ratio:4/3;border-radius:16px;padding:16px;display:flex;align-items:flex-end;color:#0f1433;font:800 1.1rem var(--head);border:0;cursor:zoom-in;text-align:left;background-size:cover;background-position:center}
+.form{display:grid;gap:10px;max-width:520px;margin-bottom:22px}
+.form input,.form textarea{padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}
+.msg{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;max-width:520px}.msg small{color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--blue)}
+.timeline li{position:relative;padding:0 0 26px 20px}
+.timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--sun);border:3px solid var(--blue)}
+.timeline time{font-weight:600;color:var(--accent)}.timeline h3{margin:2px 0;font:800 1.2rem var(--head)}.timeline p{margin:0;color:var(--muted)}
+.contact{display:flex;flex-wrap:wrap;gap:12px}
+dialog{border:0;border-radius:20px;padding:26px;background:var(--surface);color:var(--text);max-width:min(440px,92vw);width:100%}
+dialog::backdrop{background:rgba(5,8,30,.6)}
+dialog .big{width:100%;aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;font:800 1.6rem var(--head);color:#0f1433}
+#top2{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--sun);color:#0f1433;font-size:1.3rem;cursor:pointer;display:none}
+footer{padding:34px 0;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;align-items:center;gap:14px;justify-content:center;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.poll i{transition:none}}
+</style>
+</head>
+<body>
+<!-- LOGO (SVG). Ganti dengan <img src="logo.png"> kalau punya logo sendiri -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 120 120">
+<polygon points="60,6 108,33 108,87 60,114 12,87 12,33" fill="#2338f5" stroke="#ffc933" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#ffc933" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M12 60H26M94 60H108M60 6V20M60 100V114"/></g>
+<g fill="#ffc933"><circle cx="26" cy="60" r="3.5"/><circle cx="94" cy="60" r="3.5"/><circle cx="60" cy="20" r="3.5"/><circle cx="60" cy="100" r="3.5"/></g>
+<text x="60" y="73" text-anchor="middle" font-size="40" font-weight="800" fill="#fff" font-family="Bricolage Grotesque,Arial,sans-serif" letter-spacing="-2">26</text></symbol></svg>
+
+<div id="banner"><div class="wrap"><span id="info"></span><button type="button" id="tutup" aria-label="Tutup pengumuman">×</button></div></div>
+<nav><div class="wrap">
+<a class="brand" href="#top"><svg class="logo" width="34" height="34"><use href="#logo"/></svg>FTI 26</a>
+<a href="#anggota">Anggota</a><a href="#polling">Polling</a><a href="#galeri">Galeri</a><a href="#pesan">Pesan</a>
+<button class="pill" id="bagi" type="button">Bagikan</button><button class="pill" id="tema" type="button" aria-label="Ganti tema">Tema</button>
+</div></nav>
+
+<header class="hero" id="top"><div id="fx" aria-hidden="true"></div><div class="wrap"><div>
+<h1>FTI<span>26</span></h1><p id="slogan"></p>
+<div class="stats"><div><strong id="hari">0</strong>hari bersama</div><div><strong id="jml">0</strong>anggota</div><div><strong id="jprodi">0</strong>program studi</div></div>
+<div class="cd"><small id="cdNama"></small><div class="t"><div><b id="cd">0</b>hari</div><div><b id="ch">0</b>jam</div><div><b id="cm">0</b>menit</div><div><b id="cs">0</b>detik</div></div></div>
+</div><svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Logo FTI 26"><use href="#logo"/></svg></div></header>
+
+<main>
+<section id="tentang"><div class="wrap"><h2>Tentang angkatan</h2>
+<p class="lead">FTI 26 UNSAP adalah rumah bagi mahasiswa baru Fakultas Teknologi Informasi tahun 2026. Di sini kami berbagi catatan kuliah, mengerjakan proyek bersama, dan saling dukung sampai wisuda.</p>
+<div class="cards"><div class="card"><h3>Visi</h3><p>Menjadi angkatan yang kompak, berprestasi, dan bermanfaat bagi sesama.</p></div>
+<div class="card"><h3>Misi</h3><ul><li>Saling membantu dalam belajar</li><li>Berkarya lewat proyek teknologi</li></ul></div>
+<div class="card"><h3>Nilai kami</h3><p>Kolaborasi, rasa ingin tahu, dan tidak ada yang tertinggal.</p></div></div></div></section>
+
+<section class="band"><div class="wrap arti"><svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Logo"><use href="#logo"/></svg>
+<div><h2>Makna logo</h2><p class="lead" style="margin:0">Segi enam melambangkan struktur yang kuat, seperti ikatan antaranggota. Jalur dan titik kuning adalah sirkuit yang menghubungkan kita, dan angka 26 menandai tahun kita memulai.</p></div></div></section>
+
+<section id="pengurus"><div class="wrap"><h2>Pengurus angkatan</h2><p class="lead">Orang-orang yang menjaga angkatan tetap jalan.</p><div class="org" id="org"></div></div></section>
+
+<section id="anggota" class="band"><div class="wrap"><h2>Anggota</h2><p class="lead">Cari nama, saring per prodi, lalu klik kartu untuk melihat profil.</p>
+<div class="tools"><input class="search" id="cari" type="search" placeholder="Cari nama…" aria-label="Cari anggota"><div class="chips" id="chips"></div></div>
+<div class="grid" id="daftar"></div><p class="empty" id="kosong">Tidak ada anggota yang cocok.</p></div></section>
+
+<section id="polling"><div class="wrap"><h2>Polling angkatan</h2><p class="lead" id="tanya"></p><div class="poll" id="poll" style="max-width:520px"></div></div></section>
+
+<section id="galeri" class="band"><div class="wrap"><h2>Galeri</h2><p class="lead">Ketuk untuk memperbesar. Isi properti <code>foto</code> untuk memakai foto asli.</p><div class="gal" id="gal"></div></div></section>
+
+<section id="pesan"><div class="wrap"><h2>Buku pesan</h2><p class="lead">Tinggalkan pesan untuk angkatan. Tersimpan di perangkatmu.</p>
+<div class="form"><input id="pNama" placeholder="Namamu" maxlength="40"><textarea id="pIsi" rows="3" placeholder="Pesanmu…" maxlength="240"></textarea><button class="btn" type="button" id="kirim">Kirim pesan</button></div><div id="pList"></div></div></section>
+
+<section id="kegiatan" class="band"><div class="wrap"><h2>Kegiatan</h2><ol class="timeline" id="tl"></ol></div></section>
+
+<section id="kontak"><div class="wrap"><h2>Hubungi kami</h2><div class="contact">
+<a class="btn" href="mailto:fti26@example.com">Kirim email</a><a class="btn alt" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a class="btn alt" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div></div></section>
+</main>
+
+<footer><div class="wrap"><svg class="logo" width="30" height="30"><use href="#logo"/></svg><span>©️ 2026 FTI 26. Dibuat oleh dan untuk angkatan.</span></div></footer>
+<button id="top2" type="button" aria-label="Kembali ke atas">↑</button>
+<dialog id="dlg"><div id="dlgBody"></div><p style="text-align:right;margin:16px 0 0"><button class="btn" type="button" id="dlgX">Tutup</button></p></dialog>
+
+<script>
+/* ====== EDIT DATA DI SINI ====== */
+const SLOGAN="Angkatan 2026 Fakultas Teknologi Informasi. Belajar bareng, membangun bareng.";
+const PENGUMUMAN="Pendaftaran Hackathon FTI 26 dibuka! Hubungi pengurus untuk ikut.";
+const MULAI="2026-08-17";
+const ACARA={nama:"Menuju Hackathon FTI 26",tanggal:"2027-01-17T08:00:00"};
+const PENGURUS=[{nama:"Dimas Pardiyansah",jabatan:"Ketua Angkatan"},{nama:"Elfira Khairunisa Al Raniri",jabatan:"Wakil Ketua"},{nama:"Taylor Swift",jabatan:"Sekretaris"},{nama:"The Jeblogs",jabatan:"Bendahara"}];
+
+/* ANGGOTA: IF = Informatika, SI = Sistem Informasi.
+   ig = username Instagram tanpa @ (contoh ig:"username_kamu") */
+const IF="Informatika",SI="Sistem Informasi";
+const ANGGOTA=[
+{nama:"Abdul Rais",prodi:IF,ig:""},
+{nama:"Aditya Herpavi",prodi:IF,ig:""},
+{nama:"Afgan Maulana",prodi:SI,ig:"agonjs_"},
+{nama:"Akmal Rosyadi",prodi:IF,ig:""},
+{nama:"Bayu Kartiwa Perdana",prodi:IF,ig:""},
+{nama:"Chintya Fitri Ashari",prodi:IF,ig:""},
+{nama:"Daffa Putra Wijaya",prodi:IF,ig:""},
+{nama:"Dzibril Qaylan Bahtiar",prodi:IF,ig:""},
+{nama:"Elfira Khairunisa Al Raniri",prodi:IF,ig:""},
+{nama:"Fabil Fauziah",prodi:IF,ig:""},
+{nama:"Faisal Anwar",prodi:IF,ig:""},
+{nama:"Fajar Cahya Ibrahimawan",prodi:IF,ig:""},
+{nama:"Faris Abdul Hakim",prodi:IF,ig:""},
+{nama:"Faris Ahmad Faizin",prodi:IF,ig:""},
+{nama:"Fatwa Nur Alim",prodi:IF,ig:""},
+{nama:"Fazri Alfauzan",prodi:IF,ig:""},
+{nama:"Ghifari Haidar Ali Pasha",prodi:IF,ig:""},
+{nama:"Guswita Rahmi",prodi:IF,ig:""},
+{nama:"Hizkia Ramadhan",prodi:IF,ig:""},
+{nama:"Ihsanudin Syukur",prodi:IF,ig:""},
+{nama:"Jabar Maharullah Hidayat",prodi:IF,ig:""},
+{nama:"Jihan Alfiyah Nurfaridah",prodi:IF,ig:""},
+{nama:"Kelvin Theovara",prodi:IF,ig:""},
+{nama:"Legian Zaqi",prodi:IF,ig:""},
+{nama:"Lulu Nurdila Sabaniaturifa",prodi:IF,ig:""},
+{nama:"Mela Aulia Syarifah",prodi:IF,ig:""},
+{nama:"Mohamad Aditiya Zaelani",prodi:IF,ig:""},
+{nama:"Mohammad Fitra Nugraha",prodi:IF,ig:""},
+{nama:"Muadz Mumajjadi",prodi:IF,ig:""},
+{nama:"Mufid Anwar Kawakibi",prodi:IF,ig:""},
+{nama:"Muhamad Dzaky Alfaturahmat",prodi:IF,ig:""},
+{nama:"Muhamad Faiz Hakim",prodi:IF,ig:""},
+{nama:"Muhammad Azril Baihaqi",prodi:IF,ig:""},
+{nama:"Muhammad Dzaki Fikriyya",prodi:IF,ig:""},
+{nama:"Muhammad Dzikri Khairul Umam",prodi:IF,ig:""},
+{nama:"Muhammad Fakhri Al Ghozali",prodi:IF,ig:""},
+{nama:"Muhammad Fathir Nugraha",prodi:IF,ig:""},
+{nama:"Muhammad Fathurrozi",prodi:IF,ig:""},
+{nama:"Muhammad Fiqhan Yazid",prodi:IF,ig:""},
+{nama:"Muhammad Ghilman Al Faza",prodi:IF,ig:""},
+{nama:"Muhammad Mirza Hamid",prodi:IF,ig:""},
+{nama:"Muhammad Raflie Mahardika",prodi:IF,ig:""},
+{nama:"Muhammad Razka Ryansyah Shidiq",prodi:IF,ig:""},
+{nama:"Muhammad Refaldina Dwinur Febriansyah",prodi:IF,ig:""},
+{nama:"Muhammad Rifqi Awalurahman",prodi:IF,ig:""},
+{nama:"Nayla Hanifah Santos",prodi:IF,ig:""},
+{nama:"Nayla Surya Utami",prodi:IF,ig:""},
+{nama:"Nisa Siti Muslimah",prodi:IF,ig:""},
+{nama:"Raihan Muhammad Kafi",prodi:IF,ig:""},
+{nama:"Rio Fadillah Putra",prodi:IF,ig:""},
+{nama:"Rival Mochammad Rizki",prodi:IF,ig:""},
+{nama:"Rizqy Maulana Ramadhan",prodi:IF,ig:""},
+{nama:"Salwa Varisa",prodi:IF,ig:""},
+{nama:"Sandy Harryanto",prodi:IF,ig:""},
+{nama:"Silvia Rosmawati",prodi:IF,ig:""},
+{nama:"Sultan Awian Thoriq",prodi:IF,ig:""},
+{nama:"Syalwa Azzahra",prodi:IF,ig:""},
+{nama:"Vany Dianhayati",prodi:IF,ig:""},
+{nama:"Virdy Firdaus Saeful",prodi:IF,ig:""},
+{nama:"Yusuf",prodi:IF,ig:""},
+{nama:"Zahra Syhan Sutisna",prodi:IF,ig:""},
+{nama:"Zein Pinuji Abdul Manaf",prodi:IF,ig:""},
+{nama:"Afrina Yusriani Nurazizah",prodi:SI,ig:""},
+{nama:"Agus Nu’man Zein",prodi:SI,ig:""},
+{nama:"Aldi Ridha Hermawan",prodi:SI,ig:""},
+{nama:"Alin Gumilar",prodi:SI,ig:""},
+{nama:"Aryasatya Bintang Efendi",prodi:SI,ig:""},
+{nama:"Azri Hilman Iwansyah",prodi:SI,ig:""},
+{nama:"Bimo Fikry Prayoga",prodi:SI,ig:""},
+{nama:"Dany Rizaldi Putra",prodi:SI,ig:"rizaaldiiii"},
+{nama:"Destia Julianti Darajat",prodi:SI,ig:""},
+{nama:"Diki Faisal Muharam",prodi:SI,ig:""},
+{nama:"Diky Ramadhan",prodi:SI,ig:""},
+{nama:"Dimas Arya Desri Alfarizi",prodi:SI,ig:""},
+{nama:"Dimas Pardiyansah",prodi:SI,ig:"dimasprdysh"},
+{nama:"Erwin Nawawi Nuryana",prodi:SI,ig:""},
+{nama:"Farid Fachrurozi",prodi:SI,ig:""},
+{nama:"Ghifari Zayyan Fakhar",prodi:SI,ig:""},
+{nama:"Hilyatul Aulia",prodi:SI,ig:""},
+{nama:"Indah Nuriah",prodi:SI,ig:""},
+{nama:"Indra Sukmana",prodi:SI,ig:""},
+{nama:"Intan Rizkyka Rahayu",prodi:SI,ig:""},
+{nama:"Karmila Khoerunnisa",prodi:SI,ig:""},
+{nama:"Luthfiana Alatifazrin",prodi:SI,ig:""},
+{nama:"M. Rizqi Tazrul Muluk",prodi:SI,ig:""},
+{nama:"Mela Melani",prodi:SI,ig:""},
+{nama:"Mochamad Rizki Hafiz",prodi:SI,ig:""},
+{nama:"Mochammad Farrel Prayoga",prodi:SI,ig:""},
+{nama:"Muhamad Rifki Farela",prodi:SI,ig:""},
+{nama:"Muhamad Syaki Dzikra Abdilah",prodi:SI,ig:""},
+{nama:"Muhammad Alif Eshan",prodi:SI,ig:""},
+{nama:"Muhammad Farel Hermansyah",prodi:SI,ig:""},
+{nama:"Muhammad Fariz Alfaridzi",prodi:SI,ig:""},
+{nama:"Muhammad Puja Santoso",prodi:SI,ig:""},
+{nama:"Nanda Nugraha",prodi:SI,ig:""},
+{nama:"Natissa Nurfariztiawan",prodi:SI,ig:""},
+{nama:"Nida Nabila",prodi:SI,ig:""},
+{nama:"Rika Dwi Agustin",prodi:SI,ig:""},
+{nama:"Riza Triani Mufidah",prodi:SI,ig:""},
+{nama:"Sarah Nurrizky Rayagung",prodi:SI,ig:""},
+{nama:"Sinta Ameli Sari",prodi:SI,ig:""},
+{nama:"Siti Yuliani Pratiwi",prodi:SI,ig:""},
+{nama:"Yessica Ramadhani",prodi:SI,ig:""},
+{nama:"Zahran Sukma Nugraha",prodi:SI,ig:""}];
+
+const POLLING={tanya:"Tema jakang?",opsi:["Biru klasik","Hitam minimalis","Kuning cerah"]};
+const GALERI=[{judul:"Orientasi",warna:"#ffc933"},{judul:"Malam keakraban",warna:"#7ee0c3"},{judul:"Hackathon",warna:"#b9a8ff"},{judul:"Kerja kelompok",warna:"#ff9e80"},{judul:"Olahraga bareng",warna:"#8fd3ff"},{judul:"Foto angkatan",warna:"#ffc933"}];
+const KEGIATAN=[{tgl:"Agustus 2026",judul:"Orientasi mahasiswa baru",isi:"Hari pertama bertemu seluruh teman angkatan."},{tgl:"September 2026",judul:"Malam keakraban",isi:"Kenalan lebih dekat dan menentukan pengurus."},{tgl:"November 2026",judul:"Lomba internal",isi:"Tim lintas prodi saling beradu ide."}];
+/* ================================ */
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const warna=["#ffc933","#7ee0c3","#ff9e80","#b9a8ff","#8fd3ff"];
+const ini=n=>n.split(" ").map(k=>k[0]).slice(0,2).join("").toUpperCase();
+const ava=(n,i)=>`<div class="ava" style="background:${warna[i%5]}">${esc(ini(n))}</div>`;
+const simpan=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const muat=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+
+/* dasar */
+$("slogan").textContent=SLOGAN;$("info").textContent=PENGUMUMAN;
+$("tutup").onclick=()=>$("banner").remove();
+const prodi=[...new Set(ANGGOTA.map(a=>a.prodi))];
+$("jml").textContent=ANGGOTA.length;$("jprodi").textContent=prodi.length;
+$("hari").textContent=Math.max(0,Math.floor((Date.now()-new Date(MULAI))/864e5));
+$("org").innerHTML=PENGURUS.map((p,i)=>`<div class="card">${ava(p.nama,i)}<strong>${esc(p.nama)}</strong><small>${esc(p.jabatan)}</small></div>`).join("");
+$("tl").innerHTML=KEGIATAN.map(k=>`<li><time>${esc(k.tgl)}</time><h3>${esc(k.judul)}</h3><p>${esc(k.isi)}</p></li>`).join("");
+
+/* tema */
+const root=document.documentElement,t0=muat("tema",null);if(t0)root.dataset.theme=t0;
+$("tema").onclick=()=>{const g=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=g?"light":"dark";simpan("tema",root.dataset.theme)};
+
+/* bagikan */
+$("bagi").onclick=async()=>{const d={title:document.title,url:location.href};
+try{if(navigator.share){await navigator.share(d)}else{await navigator.clipboard.writeText(d.url);$("bagi").textContent="Tersalin ✓";setTimeout(()=>$("bagi").textContent="Bagikan",1800)}}catch(e){}};
+
+/* countdown */
+$("cdNama").textContent=ACARA.nama;
+function tick(){let s=Math.max(0,Math.floor((new Date(ACARA.tanggal)-Date.now())/1000));
+$("cd").textContent=Math.floor(s/86400);$("ch").textContent=Math.floor(s%86400/3600);$("cm").textContent=Math.floor(s%3600/60);$("cs").textContent=s%60}
+tick();setInterval(tick,1000);
+
+/* anggota + modal profil */
+let pa="Semua";const dlg=$("dlg");
+function rA(){const q=$("cari").value.toLowerCase().trim();
+const h=ANGGOTA.map((a,i)=>({a,i})).filter(x=>(pa==="Semua"||x.a.prodi===pa)&&x.a.nama.toLowerCase().includes(q));
+$("daftar").innerHTML=h.map(x=>`<button class="member" type="button" data-i="${x.i}">${ava(x.a.nama,x.i)}<div><strong>${esc(x.a.nama)}</strong><small>${esc(x.a.prodi)}</small></div></button>`).join("");
+$("kosong").style.display=h.length?"none":"block"}
+function rC(){$("chips").innerHTML=["Semua",...prodi].map(p=>`<button class="chip" type="button" aria-pressed="${p===pa}" data-p="${esc(p)}">${esc(p)}</button>`).join("")}
+$("chips").onclick=e=>{const b=e.target.closest(".chip");if(b){pa=b.dataset.p;rC();rA()}};
+$("cari").oninput=rA;
+$("daftar").onclick=e=>{const b=e.target.closest(".member");if(!b)return;const a=ANGGOTA[b.dataset.i];
+$("dlgBody").innerHTML=`<div style="display:flex;gap:16px;align-items:center">${ava(a.nama,b.dataset.i)}<div><h3 style="margin:0;font:800 1.4rem var(--head)">${esc(a.nama)}</h3><span style="color:var(--muted)">${esc(a.prodi)}</span></div></div><p>Instagram: ${a.ig?`<a href="https://instagram.com/${encodeURIComponent(a.ig.replace("@",""))}" target="_blank" rel="noopener"><b>@${esc(a.ig.replace("@",""))}</b></a>`:"<b>belum diisi</b>"}</p><p style="color:var(--muted);margin:0">Anggota FTI 26.</p>`;dlg.showModal()};
+$("dlgX").onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+rC();rA();
+
+/* polling */
+$("tanya").textContent=POLLING.tanya;
+let suara=muat("suara",POLLING.opsi.map(()=>0)),pilih=muat("pilih",-1);
+function rP(){const tot=suara.reduce((a,b)=>a+b,0);
+$("poll").innerHTML=POLLING.opsi.map((o,i)=>{const pr=tot?Math.round(suara[i]/tot*100):0;
+return `<button type="button" data-i="${i}"><i style="width:${pr}%"></i><span><b>${esc(o)}${pilih===i?" ✓":""}</b><span>${suara[i]} suara · ${pr}%</span></span></button>`}).join("")+`<small style="color:var(--muted)">Suara tersimpan di perangkat ini saja.</small>`}
+$("poll").onclick=e=>{const b=e.target.closest("button");if(!b||pilih!==-1)return;pilih=+b.dataset.i;suara[pilih]++;simpan("suara",suara);simpan("pilih",pilih);rP()};rP();
+
+/* galeri */
+$("gal").innerHTML=GALERI.map((g,i)=>`<button class="shot" type="button" data-i="${i}" style="${g.foto?`background-image:url('${esc(g.foto)}')`:`background:${g.warna}`}">${g.foto?"":esc(g.judul)}</button>`).join("");
+$("gal").onclick=e=>{const b=e.target.closest(".shot");if(!b)return;const g=GALERI[b.dataset.i];
+$("dlgBody").innerHTML=`<div class="big" style="${g.foto?`background:url('${esc(g.foto)}') center/cover`:`background:${g.warna}`}">${g.foto?"":esc(g.judul)}</div><p style="margin:12px 0 0"><b>${esc(g.judul)}</b></p>`;dlg.showModal()};
+
+/* buku pesan */
+let pesan=muat("pesan",[{n:"Pengurus",t:"Selamat datang di website FTI 26! 🎉",w:"Hari ini"}]);
+function rM(){$("pList").innerHTML=pesan.map(m=>`<div class="msg"><b>${esc(m.n)}</b> <small>· ${esc(m.w)}</small><br>${esc(m.t)}</div>`).join("")}
+$("kirim").onclick=()=>{const n=$("pNama").value.trim(),t=$("pIsi").value.trim();if(!n||!t)return;
+pesan.unshift({n,t,w:new Date().toLocaleDateString("id-ID",{day:"numeric",month:"short"})});pesan=pesan.slice(0,30);simpan("pesan",pesan);$("pIsi").value="";rM()};rM();
+
+/* animasi kursor di hero */
+(function(){
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const hero=$("top"),fx=$("fx"),N=7,els=[],pos=[];
+const g=document.createElement("i");g.className="g";fx.append(g);
+for(let k=0;k<N;k++){const d=document.createElement("i");d.className="d";fx.append(d);els.push(d);pos.push({x:0,y:0})}
+let tx=0,ty=0,gx=0,gy=0,run=false;
+function loop(){gx+=(tx-gx)*.12;gy+=(ty-gy)*.12;g.style.transform=`translate(${gx}px,${gy}px)`;
+let px=tx,py=ty;pos.forEach((p,k)=>{p.x+=(px-p.x)*.35;p.y+=(py-p.y)*.35;els[k].style.transform=`translate(${p.x}px,${p.y}px) scale(${1-k/N})`;px=p.x;py=p.y});
+requestAnimationFrame(loop)}
+hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();tx=e.clientX-r.left;ty=e.clientY-r.top;
+if(!run){run=true;gx=tx;gy=ty;pos.forEach(p=>{p.x=tx;p.y=ty});loop()}fx.classList.add("on")});
+hero.addEventListener("pointerleave",()=>fx.classList.remove("on"));
+})();
+
+/* kembali ke atas */
+addEventListener("scroll",()=>{$("top2").style.display=scrollY>600?"block":"none"},{passive:true});
+$("top2").onclick=()=>scrollTo({top:0});
+</script>
+</body>
+</html>
